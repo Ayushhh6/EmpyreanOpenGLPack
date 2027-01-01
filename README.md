@@ -3,201 +3,202 @@ Optimizations done by Ayush - dm me on discord @Awesome_Ayush for urgent questio
 
 Go to the issues tab to report bugs, or dm me(include description + logs please)
 
-## Mod list
+## Mod list 
+Current Version 1.0.8
 
-- [Let's Do] Foundation
-- [Let's Do] Furniture
-- Almanac
-- Alternate Current
-- Animatica
-- AppleSkin
-- Architectury
-- AsyncParticles
-- Athena
-- AudioPlayer
-- Automobility
-- AyushEmpyreanFixes
-- BadOptimizations
-- BBE
-- Better Biome ReBlend
-- Better Mount HUD
-- BetterDays
-- BetterGrassify
-- Boat Item View
-- Brazilian Delight
-- Brewin' And Chewin'
-- Capes
-- Carry On
-- Chat Patches
-- Chipped
-- Chloride
-- CIT Resewn
-- Clean F3
-- Cloth Config v15
-- Clumps
-- Collective
-- Comforts
-- Concurrent Chunk Management Engine
-- Continuity
-- Controlling
-- Cultural Delights
-- Debugify
-- Decorative Blocks Reborn
-- Deltabox Tools
-- Diegesis
-- Disable Narrator
-- DragonLib
-- Dynamic FPS
-- e4mc
-- E4MC Voice Bridge
-- Easy NPC
-- Easy NPC (Bundle)
-- Easy NPC: Config UI
-- Eating Animation
-- EMI
-- EMI Enchanting
-- Entity Model Features
-- Entity Sound Features
-- Entity Texture Features
-- Entity View Distance
-- EntityCulling
-- Essential Warning Screen
-- Euphoria Patcher
-- Extra Mod Integrations
-- Fabric API
-- Fabric Language Kotlin
-- Farmer's Delight
-- Fast IP Ping
-- Fast Noise
-- Faster Shadow Mapper
-- FerriteCore
-- Figura
-- Forge Config API Port
-- Framework
-- Fzzy Config
-- Gear Balancer
-- GLA
-- Gnetum
-- Gravity Changer UPDATED
-- Handcrafted
-- Hands-On Delight
-- Hide Experimental Warning
-- Howling Werewolf
-- ImmediatelyFast
-- Immersive Furniture
-- Iris
-- Iris Bonk
-- Iris Shader Folder
-- IrisSearch
-- Ixeris
-- Jade
-- Just Enough Effects Descriptions
-- Just Enough Items
-- Kerria
-- Keybind Fix Plus
-- Kirri's Arcade
-- Kirri's Casino
-- Kirri's Computer
-- Kirri's Economy
-- Kirri's Phone
-- Krypton
-- LambDynamicLights
-- Language Reload
-- Lavender
-- LetMeDespawn
-- Lithium
-- Lock & Block
-- Lootr
-- MacOS Input Fixes (Helper)
-- MezzConfig
-- MidnightLib
-- Minecraft Transit Railway
-- MixinTrace
-- MmmMmmMmmMmm
-- Mod Menu
-- Model Gap Fix
-- ModernFix
-- Momentum
-- Moonlight Lib
-- More Culling
-- Mouse Tweaks
-- Moving Elevators
-- MrCrayfish's Furniture Mod: Refurbished
-- MTR Map Overlay
-- New Currencies
-- No Chat Reports
-- No Resource Pack Warnings
-- No Telemetry
-- Not Enough Crashes
-- NotEnoughAnimations
-- OneConfig
-- OptiGUI
-- Origins
-- Origins Extra Keybinds
-- oωo
-- Packet Fixer
-- Paginated Advancements
-- Papyrus Config Library
-- Particle Core
-- Pehkui
-- PolyCompose
-- Polydium
-- Polymorph
-- Polytone
-- Puzzle
-- quick-pack
-- Ragdollified
-- Ragdollified Player Revive
-- ReMonitor
-- Remove Reloading Screen
-- RenderScale
-- Resourceful Lib
-- Resourcefulconfig
-- retiNO
-- Roxy
-- Rustic Delight
-- ScalableLux
-- Scholar
-- Searchables
-- Security
-- ServerCore
-- Show the lyrics
-- Simple Voice Chat
-- Simple Voice Voice Changer
-- Simply Swords
-- Simply Tooltips
-- Slipstream
-- Social Rating
-- Sodium
-- Sodium Config Presets
-- Sound Controller
-- spark
-- Status Effect Timer
-- Structure Layout Optimizer
-- SuperMartijn642's Core Lib
-- Suppress OpenGL Errors
-- Sync
-- TaCZ Recipe Fix
-- TaCZ Tweaks
-- ThreatenGL
-- Timeless & Classics Guns: Zero Refabricated
-- ToolTip Fix
-- Ube's Delight
-- Unusual Furniture
-- Very Many Players
-- Vista
-- Voice Physics
-- Voxy SeedGen
-- Voxy Server Side
-- WaterFrames
-- WaterMedia
-- WaterMedia: Binaries
-- Windows Priority Boost
-- Without Honor: NPCs
-- WorldEdit
-- Xaero's Minimap
-- Xaero's World Map
-- YetAnotherConfigLib
-- YOSBR
-- Zarith
-- ZConfig
+- [Let's Do] Foundation - 1.1.5
+- [Let's Do] Furniture - 1.1.11
+- Almanac - 1.26.11.1
+- Alternate Current - 1.9.0
+- Animatica - 0.6.1+1.21
+- AppleSkin - 3.0.6+mc1.21
+- Architectury - 13.0.12
+- AsyncParticles - 21.1.5.1-alpha.3
+- Athena - 4.0.6
+- AudioPlayer - 1.21.1-1.13.2
+- Automobility - 0.5.0.h
+- AyushEmpyreanFixes - 1.0.8
+- BadOptimizations - 3.0.3
+- BBE - 1.3.5+mc1.21.1
+- Better Biome ReBlend - 1.5.2
+- Better Mount HUD - 1.2.4
+- BetterDays - 3.3.6.3
+- BetterGrassify - 1.8.7+fabric.1.21.1
+- Boat Item View - 0.0.6
+- Brazilian Delight - 3.0.1
+- Brewin' And Chewin' - 4.5.0
+- Capes - 1.5.4+1.21
+- Carry On - 2.2.8
+- Chat Patches - 8.0.1
+- Chipped - 4.0.2
+- Chloride - 2.0.3
+- CIT Resewn - 1.2.2+1.21
+- Clean F3 - 0.4.10
+- Cloth Config v15 - 15.0.166
+- Clumps - 19.0.0.1
+- Collective - 9.11
+- Comforts - 9.0.5+1.21.1
+- Concurrent Chunk Management Engine - 0.4.0-alpha.0.30+1.21.1
+- Continuity - 3.0.0+1.21
+- Controlling - 19.0.7
+- Cultural Delights - 0.19.8.2-refabricated
+- Debugify - 1.21.1+1.1
+- Decorative Blocks Reborn - 6.0.3
+- Deltabox Tools - 3.0.1
+- Diegesis - 1.0.0-beta.37
+- Disable Narrator - 1.0.0
+- DragonLib - 3.1.2
+- Dynamic FPS - 3.11.4
+- e4mc - 6.2.3
+- E4MC Voice Bridge - 1.2.0+1.21.1
+- Easy NPC - 7.25.0
+- Easy NPC (Bundle) - 7.25.0
+- Easy NPC: Config UI - 7.25.0
+- Eating Animation - 1.21+1.9.72
+- EMI - 1.1.24+1.21.1+fabric
+- EMI Enchanting - 0.1.2+1.21
+- Entity Model Features - 3.3.17
+- Entity Sound Features - 0.8.2
+- Entity Texture Features - 7.2.11
+- Entity View Distance - 1.3.0+1.21
+- EntityCulling - 1.12.3
+- Essential Warning Screen - 2.0.0-1.21.1
+- Euphoria Patcher - 1.11.8-r5.10.1-fabric
+- Extra Mod Integrations - 1.0.3+1.21.1
+- Fabric API - 0.116.19+1.21.1
+- Fabric Language Kotlin - 1.14.4+kotlin.2.5.0
+- Farmer's Delight - 1.21.1-3.3.6+refabricated
+- Fast IP Ping - 1.0.13
+- Fast Noise - 1.0.14+1.21
+- Faster Shadow Mapper - 1.0.2
+- FerriteCore - 7.0.3
+- Figura - 0.1.6+1.21.1
+- Forge Config API Port - 21.1.6
+- Framework - 0.13.11
+- Fzzy Config - 0.7.7+1.21
+- Gear Balancer - 1.0.3
+- GLA - 1.3.0
+- Gnetum - 4.8.0+1.21.1-fabric
+- Gravity Changer UPDATED - 1.3.7
+- Handcrafted - 4.0.3
+- Hands-On Delight - 1.11.1
+- Hide Experimental Warning - 1.3
+- Howling Werewolf - 1.7.0
+- ImmediatelyFast - 1.6.16+1.21.1
+- Immersive Furniture - 0.5.0+1.21.1
+- Iris - 1.8.14-beta.1+mc1.21.1
+- Iris Bonk - 1.21.1-0.1.5
+- Iris Shader Folder - 1.4.5-fabric
+- IrisSearch - 1.9.0-fabric
+- Ixeris - 4.7.1+1.21.1-fabric
+- Jade - 15.11.1+fabric
+- Just Enough Effects Descriptions - 1.21-2.3.6
+- Just Enough Items - 19.76.1.484
+- Kerria - 1.4.0+1.21.1-fabric
+- Keybind Fix Plus - 2.0.0
+- Kirri's Arcade - 1.3.0
+- Kirri's Casino - 0.11.2
+- Kirri's Computer - 0.5.1
+- Kirri's Economy - 1.2.0
+- Kirri's Phone - 1.4.2
+- Krypton - 0.2.8
+- LambDynamicLights - 4.8.12+1.21.1
+- Language Reload - 1.7.6+1.21.1
+- Lavender - 0.1.15+1.21
+- LetMeDespawn - 1.26.11.1
+- Lithium - 0.15.4+mc1.21.1
+- Lock & Block - 0.10.2+1.21.1
+- Lootr - 1.21.1-1.11.38.128
+- MacOS Input Fixes (Helper) - 1.17
+- MezzConfig - 0.7.6
+- MidnightLib - 1.10.1
+- Minecraft Transit Railway - 4.1.0-beta.2
+- MixinTrace - 1.1.1+1.17
+- MmmMmmMmmMmm - 1.21-2.1.2
+- Mod Menu - 11.0.5
+- Model Gap Fix - 1.21-1.6
+- ModernFix - 5.25.1+mc1.21.1
+- Momentum - 0.1.5-1.21
+- Moonlight Lib - 1.21.1-3.9.12
+- More Culling - 1.0.11
+- Mouse Tweaks - 2.26
+- Moving Elevators - 1.4.14
+- MrCrayfish's Furniture Mod: Refurbished - 1.0.22
+- MTR Map Overlay - 1.7.0
+- New Currencies - 1.0.0
+- No Chat Reports - 1.21.1-v2.9.1
+- No Resource Pack Warnings - 1.3.1
+- No Telemetry - 1.10.0
+- Not Enough Crashes - 4.4.9+1.21.1
+- NotEnoughAnimations - 1.12.8
+- OneConfig - 1.13.0
+- OptiGUI - 2.3.0-beta.9+1.21
+- Origins - 1.13.0-pre.4+mc.1.21.1
+- Origins Extra Keybinds - 1.0.0
+- oωo - 0.13.0-alpha.15.1+1.21
+- Packet Fixer - 3.3.1
+- Paginated Advancements - 2.5.1
+- Papyrus Config Library - 1.1.0.1
+- Particle Core - 0.3.3+1.21
+- Pehkui - 3.8.3+1.14.4-1.21
+- PolyCompose - 3.3.0
+- Polydium - 1.5.3
+- Polymorph - 1.2.0+1.21.1
+- Polytone - 1.21-5.3.12
+- Puzzle - 2.3.0
+- quick-pack - 1.5.2
+- Ragdollified - 1.2.2
+- Ragdollified Player Revive - 0.1.7-BETA
+- ReMonitor - 1.0.2+1.21.x
+- Remove Reloading Screen - 5.0.11+mc1.21.1-fabric
+- RenderScale - 2.0.0-beta.1
+- Resourceful Lib - 3.0.12
+- Resourcefulconfig - 3.0.11
+- retiNO - 1.0.1
+- Roxy - 0.5.1
+- Rustic Delight - 1.8.0
+- ScalableLux - 0.3.0-alpha.0.7+1.21.1
+- Scholar - 1.2.11
+- Searchables - 1.0.2
+- Security - 1.21.1-0.2.1
+- ServerCore - 1.5.19+1.21.1
+- Show the lyrics - 2.2.4+1.21.1
+- Simple Voice Chat - 1.21.1-2.6.28
+- Simple Voice Voice Changer - 1.3.1
+- Simply Swords - 1.70.2-1.21.1
+- Simply Tooltips - 0.1.5
+- Slipstream - 0.3.1
+- Social Rating - 1.0.0
+- Sodium - 0.8.15+mc1.21.1
+- Sodium Config Presets - 1.0.0+1.21.1-fabric
+- Sound Controller - 1.2.3
+- spark - 1.10.109
+- Status Effect Timer - 2.0.0+1.21
+- Structure Layout Optimizer - 1.0.14
+- SuperMartijn642's Core Lib - 1.1.30
+- Suppress OpenGL Errors - 1.2.5
+- Sync - 1.12.0
+- TaCZ Recipe Fix - 1.2.0
+- TaCZ Tweaks - 3.0.0-alpha.13+1.21.1-fabric
+- ThreatenGL - 2.0.4-release.10
+- Timeless & Classics Guns: Zero Refabricated - 1.0.2-neo1.2.0-hotfix2+mc1.21.1
+- ToolTip Fix - 1.1.1-1.20
+- Ube's Delight - 0.4.16
+- Unusual Furniture - 2.1.4
+- Very Many Players - 0.2.0+beta.7.173+1.21.1
+- Vista - 1.21.1-7.2.0
+- Voice Physics - 2.13.1
+- Voxy SeedGen - 0.3.1
+- Voxy Server Side - 0.25.0
+- WaterFrames - 3.0.0-alpha.2
+- WaterMedia - 3.0.4
+- WaterMedia: Binaries - 3.0.4
+- Windows Priority Boost - 1.0.0
+- Without Honor: NPCs - 1.0.3
+- WorldEdit - 2.15.1-SNAPSHOT+ec2fab9
+- Xaero's Minimap - 26.6.0
+- Xaero's World Map - 1.47.0
+- YetAnotherConfigLib - 3.8.2+1.21.1-fabric
+- YOSBR - 0.1.2
+- Zarith - 0.4.0
+- ZConfig - 1.0.0+1.21.x
