@@ -1,6 +1,8 @@
 # Empyrean Pack OpenGL Version
 Optimizations done by Ayush - dm me on discord @Awesome_Ayush for urgent questions
+
 Go to the issues tab to report bugs, or dm me(include description + logs please)
+
 ## Mod list
 
 - [Let's Do] Foundation
