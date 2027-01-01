@@ -4,7 +4,7 @@ Optimizations done by Ayush - dm me on discord @Awesome_Ayush for urgent questio
 Go to the issues tab to report bugs, or dm me(include description + logs please)
 
 ## Mod list 
-Current Version 1.0.8
+Current Version 1.0.9
 
 - [Let's Do] Foundation - 1.1.5
 - [Let's Do] Furniture - 1.1.11
@@ -17,7 +17,7 @@ Current Version 1.0.8
 - Athena - 4.0.6
 - AudioPlayer - 1.21.1-1.13.2
 - Automobility - 0.5.0.h
-- AyushEmpyreanFixes - 1.0.8
+- AyushEmpyreanFixes - 1.0.9
 - BadOptimizations - 3.0.3
 - BBE - 1.3.5+mc1.21.1
 - Better Biome ReBlend - 1.5.2
