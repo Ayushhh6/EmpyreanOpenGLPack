@@ -1,0 +1,201 @@
+# Empyrean Pack OpenGL Version
+Optimizations done by Ayush - dm me on discord @Awesome_Ayush for urgent questions
+Go to the issues tab to report bugs, or dm me(include description + logs please)
+## Mod list
+
+- [Let's Do] Foundation
+- [Let's Do] Furniture
+- Almanac
+- Alternate Current
+- Animatica
+- AppleSkin
+- Architectury
+- AsyncParticles
+- Athena
+- AudioPlayer
+- Automobility
+- AyushEmpyreanFixes
+- BadOptimizations
+- BBE
+- Better Biome ReBlend
+- Better Mount HUD
+- BetterDays
+- BetterGrassify
+- Boat Item View
+- Brazilian Delight
+- Brewin' And Chewin'
+- Capes
+- Carry On
+- Chat Patches
+- Chipped
+- Chloride
+- CIT Resewn
+- Clean F3
+- Cloth Config v15
+- Clumps
+- Collective
+- Comforts
+- Concurrent Chunk Management Engine
+- Continuity
+- Controlling
+- Cultural Delights
+- Debugify
+- Decorative Blocks Reborn
+- Deltabox Tools
+- Diegesis
+- Disable Narrator
+- DragonLib
+- Dynamic FPS
+- e4mc
+- E4MC Voice Bridge
+- Easy NPC
+- Easy NPC (Bundle)
+- Easy NPC: Config UI
+- Eating Animation
+- EMI
+- EMI Enchanting
+- Entity Model Features
+- Entity Sound Features
+- Entity Texture Features
+- Entity View Distance
+- EntityCulling
+- Essential Warning Screen
+- Euphoria Patcher
+- Extra Mod Integrations
+- Fabric API
+- Fabric Language Kotlin
+- Farmer's Delight
+- Fast IP Ping
+- Fast Noise
+- Faster Shadow Mapper
+- FerriteCore
+- Figura
+- Forge Config API Port
+- Framework
+- Fzzy Config
+- Gear Balancer
+- GLA
+- Gnetum
+- Gravity Changer UPDATED
+- Handcrafted
+- Hands-On Delight
+- Hide Experimental Warning
+- Howling Werewolf
+- ImmediatelyFast
+- Immersive Furniture
+- Iris
+- Iris Bonk
+- Iris Shader Folder
+- IrisSearch
+- Ixeris
+- Jade
+- Just Enough Effects Descriptions
+- Just Enough Items
+- Kerria
+- Keybind Fix Plus
+- Kirri's Arcade
+- Kirri's Casino
+- Kirri's Computer
+- Kirri's Economy
+- Kirri's Phone
+- Krypton
+- LambDynamicLights
+- Language Reload
+- Lavender
+- LetMeDespawn
+- Lithium
+- Lock & Block
+- Lootr
+- MacOS Input Fixes (Helper)
+- MezzConfig
+- MidnightLib
+- Minecraft Transit Railway
+- MixinTrace
+- MmmMmmMmmMmm
+- Mod Menu
+- Model Gap Fix
+- ModernFix
+- Momentum
+- Moonlight Lib
+- More Culling
+- Mouse Tweaks
+- Moving Elevators
+- MrCrayfish's Furniture Mod: Refurbished
+- MTR Map Overlay
+- New Currencies
+- No Chat Reports
+- No Resource Pack Warnings
+- No Telemetry
+- Not Enough Crashes
+- NotEnoughAnimations
+- OneConfig
+- OptiGUI
+- Origins
+- Origins Extra Keybinds
+- oωo
+- Packet Fixer
+- Paginated Advancements
+- Papyrus Config Library
+- Particle Core
+- Pehkui
+- PolyCompose
+- Polydium
+- Polymorph
+- Polytone
+- Puzzle
+- quick-pack
+- Ragdollified
+- Ragdollified Player Revive
+- ReMonitor
+- Remove Reloading Screen
+- RenderScale
+- Resourceful Lib
+- Resourcefulconfig
+- retiNO
+- Roxy
+- Rustic Delight
+- ScalableLux
+- Scholar
+- Searchables
+- Security
+- ServerCore
+- Show the lyrics
+- Simple Voice Chat
+- Simple Voice Voice Changer
+- Simply Swords
+- Simply Tooltips
+- Slipstream
+- Social Rating
+- Sodium
+- Sodium Config Presets
+- Sound Controller
+- spark
+- Status Effect Timer
+- Structure Layout Optimizer
+- SuperMartijn642's Core Lib
+- Suppress OpenGL Errors
+- Sync
+- TaCZ Recipe Fix
+- TaCZ Tweaks
+- ThreatenGL
+- Timeless & Classics Guns: Zero Refabricated
+- ToolTip Fix
+- Ube's Delight
+- Unusual Furniture
+- Very Many Players
+- Vista
+- Voice Physics
+- Voxy SeedGen
+- Voxy Server Side
+- WaterFrames
+- WaterMedia
+- WaterMedia: Binaries
+- Windows Priority Boost
+- Without Honor: NPCs
+- WorldEdit
+- Xaero's Minimap
+- Xaero's World Map
+- YetAnotherConfigLib
+- YOSBR
+- Zarith
+- ZConfig
