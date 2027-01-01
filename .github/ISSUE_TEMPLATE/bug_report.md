@@ -22,5 +22,5 @@ Which version of the modpack are you using?
 ## Pictures / Videos (Optional)
 Attach screenshots or videos that help explain the issue.
 
-## Crash Report / Logs (Optional)
+## Crash Report / Logs
 Attach your crash report or `latest.log` if applicable.
